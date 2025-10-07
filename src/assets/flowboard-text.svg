@@ -1,0 +1,8 @@
+<svg viewBox="0 0 250 80" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(20, 40)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="600" fill="#3b82f6" letter-spacing="-0.5">Flow</text>
+    <text x="70" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="300" fill="#64748b" letter-spacing="-0.5">Board</text>
+  </g>
+  
+  <text x="23" y="63" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="400" fill="#94a3b8" letter-spacing="1.5">GESTIÓN DE PROYECTOS</text>
+</svg>

@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  /* Colores Principales */
+  --color-primary: #3b82f6;
+  --color-primary-dark: #1e40af;
+  --color-primary-light: #60a5fa;
+
+  /* Estados de Tareas */
+  --color-pending: #94a3b8;
+  --color-on-hold: #f59e0b;
+  --color-in-progress: #3b82f6;
+  --color-under-review: #8b5cf6;
+  --color-completed: #10b981;
+
+  /* Backgrounds para estados (versión suave) */
+  --color-pending-bg: #f8fafc;
+  --color-on-hold-bg: #fef3c7;
+  --color-in-progress-bg: #eff6ff;
+  --color-under-review-bg: #f3e8ff;
+  --color-completed-bg: #f0fdf4;
+
+  /* Neutros - Light Mode */
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-border: #e2e8f0;
+  --color-text-primary: #1e293b;
+  --color-text-secondary: #64748b;
+  --color-text-tertiary: #94a3b8;
+
+  /* Dark Mode */
+  --color-background-dark: #0f172a;
+  --color-surface-dark: #1e293b;
+  --color-border-dark: #334155;
+
+  /* Tipografía */
+  --font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+}
+
+/* 3. Aplicar Inter globalmente */
+body {
+  font-family: var(--font-family);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--line-height-normal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
